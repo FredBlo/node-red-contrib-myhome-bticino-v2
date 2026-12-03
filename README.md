@@ -24,7 +24,7 @@ Control Bticino / Legrand MyHome&#8482; components from Node-RED : node-red-cont
 		- **`*#1*16##`** to ask for status about light **16**, receiving as a response **`*1*1*16##`** when is ON or **`*1*0*16##`** when is OFF
 
 ## 2. Version history
-### v3.0.5 (latest available) - 11/2026
+### v3.0.5 (latest available) - 12/2026
 - **MH Gateway**
   - ***Improvement*** : a new option was added to ask the temperature central unit for its current state on (re)connection, mirroring the existing lights and shutters options. All deployed Temperature Central Unit nodes get updated accordingly. This can be configured in the gateway's Temperature section, and is disabled by default.
   - ***Improvement*** : BUS registry concept documentation was reviewed

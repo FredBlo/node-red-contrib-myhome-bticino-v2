@@ -1,6 +1,6 @@
 # node-red-contrib-myhome-bticino-v2
 ## Version history
-### v3.0.5 (latest available) - 11/2026
+### v3.0.5 (latest available) - 12/2026
 - **MH Gateway**
   - ***Improvement*** : a new option was added to ask the temperature central unit for its current state on (re)connection, mirroring the existing lights and shutters options. All deployed Temperature Central Unit nodes get updated accordingly. This can be configured in the gateway's Temperature section, and is disabled by default.
   - ***Improvement*** : BUS registry concept documentation was reviewed
